@@ -1,3 +1,137 @@
 {
-  "articles": []
+  "articles": [
+    {
+      "id": "g-2026-12-03-europa-clipper-dunya",
+      "cat": "gundem",
+      "title": "Europa Clipper, Jüpiter yolunda Dünya'dan hız aldı",
+      "date": "2026-12-03",
+      "source": "NASA/JPL, Universe Today, Technology.org",
+      "tags": [
+        "bilim"
+      ],
+      "paragraphs": [
+        "NASA'nın Europa Clipper uzay aracı 3 Aralık'ta Dünya'nın çok yakınından geçti. Araç, Batı Afrika'nın üzerinde yaklaşık 3 bin kilometre yükseklikten süzüldü. Bu kısa ziyaretin amacı, gezegenimizin çekim gücünden yararlanıp hız kazanmaktı.",
+        "Bu yönteme kütle çekim yardımı deniyor. Araç, bir gezegenin yanından doğru açıyla geçince yakıt harcamadan hızlanır ve yönünü değiştirir. Europa Clipper daha önce, Mart 2025'te, aynı manevrayı Mars'ın yanından geçerek yapmıştı.",
+        "Araç Ekim 2024'te Falcon Heavy roketiyle fırlatıldı. Güneş panelleri uç uca yaklaşık 30 metre uzunluğunda. Bu boyutuyla NASA'nın başka bir gezegene gönderdiği en büyük araç sayılıyor.",
+        "Geçiş sırasında bilim aletlerinin hepsi açılıp denendi. Örneğin manyetik alan ölçen cihaz, Dünya'nın iyi bilinen manyetik alanına göre ayarlandı. Böylece ekip, aletlerin uzun yolculuktan önce doğru çalıştığını kontrol etme fırsatı buldu.",
+        "Europa Clipper'ın hedefi, Jüpiter'in uydusu Europa. Bu uydunun buz kabuğunun altında tuzlu bir okyanus olduğu düşünülüyor. Araç Nisan 2030'da Jüpiter'e varacak ve Europa'nın yakınından defalarca geçerek bu okyanusun yaşama uygun koşullar taşıyıp taşımadığını araştıracak."
+      ],
+      "questions": [
+        {
+          "q": "Europa Clipper Dünya'nın yanından neden geçti?",
+          "options": [
+            "Çekim gücünden yararlanıp hız kazanmak için",
+            "Yakıt almak için",
+            "Dünya'nın fotoğrafını çekip geri dönmek için"
+          ]
+        },
+        {
+          "q": "Araç Jüpiter'e ne zaman varacak?",
+          "options": [
+            "Nisan 2030'da",
+            "Mart 2025'te",
+            "Aralık 2027'de"
+          ]
+        },
+        {
+          "q": "Europa'nın buz kabuğunun altında ne olduğu düşünülüyor?",
+          "options": [
+            "Tuzlu bir okyanus",
+            "Erimiş kaya",
+            "Boş bir mağara"
+          ]
+        }
+      ],
+      "expires": "2027-01-02"
+    },
+    {
+      "id": "g-2026-12-01-cygnus-jim-lovell",
+      "cat": "gundem",
+      "title": "Uzay istasyonuna Jim Lovell adını taşıyan kargo aracı ulaştı",
+      "date": "2026-12-01",
+      "source": "Space.com, Nature World News, NASA",
+      "tags": [
+        "bilim"
+      ],
+      "paragraphs": [
+        "Uluslararası Uzay İstasyonu'na yeni bir kargo aracı ulaştı. Northrop Grumman şirketinin Cygnus XL aracı, 29 Kasım'da Florida'dan bir Falcon 9 roketiyle fırlatıldı. İki gün sonra, 1 Aralık sabahı istasyona vardı.",
+        "Araç istasyona kendi başına kenetlenmedi. İstasyondaki NASA astronotları Jessica Watkins ve Luke Delaney, Canadarm2 adlı robot kolu kullanarak aracı yakaladı. Ardından araç, boşaltılmak üzere istasyonun bir bölümüne bağlandı.",
+        "Cygnus, yaklaşık 5 bin kilogram malzeme taşıyor. Yükün içinde erzak ve ekipmanın yanında bilimsel deneyler de var. Bunlardan bazıları radyasyon ölçümü ve uzun uzay yolculuklarında yiyecek üretimi üzerine.",
+        "Araca, Apollo 13 görevinin komutanı Jim Lovell'ın adı verildi. Lovell, ünlü Apollo 13 yolculuğundan önce Apollo 8 ile Ay'ın çevresinde dolaşan ilk mürettebat arasında da yer almıştı. Hayatını kaybeden astronot, bu araçla anılmış oldu.",
+        "Cygnus, Mayıs 2027'ye kadar istasyonda kalacak. Sonra içi istasyonun çöpleriyle doldurulacak ve ayrılacak. Atmosfere girdiğinde yanarak yok olacak, yani bu araçlar yalnızca bir kez kullanılıyor."
+      ],
+      "questions": [
+        {
+          "q": "Kargo aracını istasyonda kim yakaladı?",
+          "options": [
+            "Robot kolu kullanan iki astronot",
+            "Araç kendi başına kenetlendi",
+            "Yerdeki bir uzaktan kumanda ekibi"
+          ]
+        },
+        {
+          "q": "Araca kimin adı verildi?",
+          "options": [
+            "Jim Lovell'ın",
+            "Neil Armstrong'un",
+            "Yuri Gagarin'in"
+          ]
+        },
+        {
+          "q": "Görevin sonunda aracın başına ne gelecek?",
+          "options": [
+            "Çöple dolup atmosferde yanacak",
+            "Dünya'ya inip yeniden kullanılacak",
+            "Ay'a gönderilecek"
+          ]
+        }
+      ],
+      "expires": "2026-12-31"
+    },
+    {
+      "id": "g-2026-11-25-utkan-demirci-madalya",
+      "cat": "gundem",
+      "title": "Rahmi M. Koç Bilim Madalyası Utkan Demirci'nin oldu",
+      "date": "2026-11-25",
+      "source": "Diken, Ekonomi Gazetesi, Posta",
+      "tags": [
+        "bilim",
+        "yerel"
+      ],
+      "paragraphs": [
+        "Koç Üniversitesi'nin verdiği Rahmi M. Koç Bilim Madalyası bu yıl Prof. Dr. Utkan Demirci'ye verildi. Madalya, 25 Kasım'da İstanbul'da düzenlenen bir törenle sahibine ulaştı. Demirci, Stanford Üniversitesi'nde öğretim üyesi olarak çalışıyor.",
+        "Madalya 2016'dan beri her yıl veriliyor. Bilime katkı yapmış ve henüz 50 yaşına girmemiş Türk kökenli araştırmacılar için düşünülmüş. Bir yıl fen, mühendislik ve tıp alanından, ertesi yıl sosyal bilimler ve hukuk gibi alanlardan bir isim seçiliyor. Bu yıl ödül on birinci kez sahibini buldu.",
+        "Demirci biyomedikal mühendisi. Yani mühendislik bilgisini tıbbın sorunlarına uyguluyor. Ekibi, ucuz ve taşınabilir test cihazları üzerinde çalışıyor.",
+        "Araştırmalarının bir kısmı, hücrelerin kana bıraktığı çok küçük keseciklerle ilgili. Bu kesecikler, hücrelerden çıkan küçük mektuplara benzetiliyor; içlerinde hücre hakkında bilgi taşıyorlar. Ekip, bu mektupları kandan ayırıp okuyabilen bir yöntem geliştirdi.",
+        "Demirci'nin ekibinin geliştirdiği bir başka teknoloji, tüp bebek tedavilerinde kullanılan küçük bir çip. Bu çip bugün 60 ülkede kullanılıyor. Demirci törende, ödülü genç araştırmacılara kapı açmak için bir fırsat olarak gördüğünü anlattı."
+      ],
+      "questions": [
+        {
+          "q": "Utkan Demirci hangi üniversitede çalışıyor?",
+          "options": [
+            "Stanford Üniversitesi",
+            "Harvard Üniversitesi",
+            "Koç Üniversitesi"
+          ]
+        },
+        {
+          "q": "Madalya kimlere veriliyor?",
+          "options": [
+            "50 yaşından küçük Türk kökenli araştırmacılara",
+            "Yalnızca Türkiye'deki öğrencilere",
+            "Emekli bilim insanlarına"
+          ]
+        },
+        {
+          "q": "Yazıda hücrelerin kana bıraktığı kesecikler neye benzetiliyor?",
+          "options": [
+            "Mektuplara",
+            "Tuğlalara",
+            "Pillere"
+          ]
+        }
+      ],
+      "expires": "2026-12-25"
+    }
+  ]
 }
