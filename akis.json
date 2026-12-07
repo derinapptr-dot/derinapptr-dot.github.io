@@ -1,6 +1,95 @@
 {
   "articles": [
     {
+      "id": "g-2026-12-07-gaia-dr4-yildiz-haritasi",
+      "cat": "gundem",
+      "title": "Gaia'nın yeni haritası: 2,8 milyar gök cismi",
+      "date": "2026-12-07",
+      "source": "ESA, UCL, Space.com, Sci.News, IFLScience",
+      "tags": [
+        "bilim",
+        "uzay"
+      ],
+      "paragraphs": [
+        "Avrupa Uzay Ajansı (ESA), Gaia uzay teleskobunun dördüncü büyük veri paketini 2 Aralık'ta yayımladı. Paket, yaklaşık 2,8 milyar yıldızın ve başka gök cisminin bilgisini içeriyor. Bu, Samanyolu'nun bugüne kadarki en ayrıntılı haritası sayılıyor.",
+        "Gaia, Aralık 2013'te fırlatıldı. Görevi, yıldızların konumunu, hareketini ve parlaklığını çok hassas biçimde ölçmekti. Yeni paket, teleskobun ilk 66 ayında, yani yaklaşık 5,5 yılda topladığı verilere dayanıyor. Toplam boyut yaklaşık 400 terabayt.",
+        "Pakette dikkat çeken bir bulgu, sessiz kara delikler. Bunlar çevrelerinden madde yutmadıkları için ışık saçmıyor. Gaia daha önce bu türden 3 tane bulmuştu. Yeni verilerle 23 tane daha eklendi ve sayı 26'ya çıktı.",
+        "Yeni bulunanlardan biri, Dünya'ya bilinen en yakın kara delik. Yaklaşık 650 ışık yılı uzakta. Bu mesafe insan ölçüsüyle çok büyük, yani bize hiçbir tehlikesi yok.",
+        "Veriler, birkaç bin olası ötegezegen de ortaya koydu. Ötegezegen, Güneş dışındaki bir yıldızın çevresinde dönen gezegen demek. Gaia 2025'te emekliye ayrıldı, ama bilim insanları verilerini yıllarca inceleyecek. Tüm görevi kapsayan son paketin 2030'larda çıkması bekleniyor."
+      ],
+      "questions": [
+        {
+          "q": "Gaia'nın yeni veri paketinde yaklaşık kaç gök cismi var?",
+          "options": [
+            "2,8 milyar",
+            "26 milyon",
+            "400 bin"
+          ]
+        },
+        {
+          "q": "Yeni verilerle bilinen sessiz kara delik sayısı kaça çıktı?",
+          "options": [
+            "26",
+            "3",
+            "650"
+          ]
+        },
+        {
+          "q": "Dünya'ya bilinen en yakın kara delik ne kadar uzakta?",
+          "options": [
+            "Yaklaşık 650 ışık yılı",
+            "Yaklaşık 66 ışık yılı",
+            "Yaklaşık 5,5 ışık yılı"
+          ]
+        }
+      ],
+      "expires": "2027-01-06"
+    },
+    {
+      "id": "g-2026-12-07-emre-sakci-dunya-sampiyonu",
+      "cat": "gundem",
+      "title": "Emre Sakçı, Pekin'de dünya şampiyonu oldu",
+      "date": "2026-12-07",
+      "source": "European Aquatics, Fotomaç, Akşam",
+      "tags": [
+        "spor"
+      ],
+      "paragraphs": [
+        "Milli yüzücü Emre Sakçı, Çin'in başkenti Pekin'deki Dünya Kısa Kulvar Yüzme Şampiyonası'nda altın madalya kazandı. Erkekler 50 metre kurbağalama finalinde ilk sırada yer aldı. Yarış, şampiyonanın son günü olan 6 Aralık'ta yapıldı.",
+        "Sakçı, havuzu 25,14 saniyede tamamladı. Kurbağalama, kolların ve bacakların kurbağa hareketine benzer biçimde çalıştığı yüzme stili. 50 metre ise bu stilin en kısa ve en hızlı yarışı.",
+        "Kısa kulvar, 25 metrelik havuzda yapılan yarışlar demek. Olimpiyat havuzu ise 50 metre uzunluğunda. Kısa havuzda yüzücüler daha sık dönüş yapar, bu yüzden dönüş tekniği çok önemlidir.",
+        "Bu altın madalya, Türkiye'nin bu şampiyonanın tarihindeki ilk altın madalyası oldu. Sakçı'nın madalyası, Türk yüzmesi için önemli bir dönüm noktası olarak görüldü.",
+        "Emre Sakçı, Fenerbahçe'nin sporcusu. Yarışın ardından birçok kişi onu tebrik etti. Genç yüzücüler için de güçlü bir örnek oldu."
+      ],
+      "questions": [
+        {
+          "q": "Emre Sakçı hangi yarışta şampiyon oldu?",
+          "options": [
+            "Erkekler 50 metre kurbağalama",
+            "Erkekler 100 metre serbest",
+            "Erkekler 200 metre sırtüstü"
+          ]
+        },
+        {
+          "q": "Sakçı'nın şampiyonluk derecesi neydi?",
+          "options": [
+            "25,14 saniye",
+            "22,57 saniye",
+            "26,80 saniye"
+          ]
+        },
+        {
+          "q": "Kısa kulvar yarışları kaç metrelik havuzda yapılır?",
+          "options": [
+            "25 metre",
+            "50 metre",
+            "100 metre"
+          ]
+        }
+      ],
+      "expires": "2027-01-06"
+    },
+    {
       "id": "g-2026-12-03-europa-clipper-dunya",
       "cat": "gundem",
       "title": "Europa Clipper, Jüpiter yolunda Dünya'dan hız aldı",
