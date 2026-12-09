@@ -1,6 +1,141 @@
 {
   "articles": [
     {
+      "id": "g-2026-12-09-venus-yasanabilir-donem",
+      "cat": "gundem",
+      "title": "Venüs'te yaşama uygun dönem kısa sürmüş olabilir",
+      "date": "2026-12-09",
+      "source": "Harvard SEAS, Nature Astronomy, Sci.News",
+      "tags": [
+        "bilim",
+        "uzay"
+      ],
+      "paragraphs": [
+        "Venüs bugün Güneş sisteminin en sıcak gezegeni. Kalın bulutlarla kaplı ve yüzeyinde sıvı su yok. Yine de bilim insanları uzun süredir merak ediyor: Venüs geçmişte okyanusları olan, yaşama uygun bir yer olabilir miydi?",
+        "Harvard ve MIT'den araştırmacılar bu soruya yeni bir yanıt verdi. Çalışma Aralık başında Nature Astronomy dergisinde yayımlandı. Ekibe göre Venüs yaşama uygun olduysa bile bu dönem en fazla yaklaşık 300 milyon yıl sürdü.",
+        "Bu süre, önceki bazı tahminlerden yaklaşık 10 kat daha kısa. Önceki hesaplar Venüs'ün hep aynı yavaşlıkta döndüğünü varsayıyordu. Yeni çalışma ise gezegenin dönüş hızının zamanla değiştiğini hesaba kattı.",
+        "Araştırmacılara göre iklim ile dönüş birbirini etkiliyor. Güneş ışığı atmosferi eşit ısıtmıyor ve bu dengesizlik gezegenin dönüşünü değiştirebiliyor. Yaşama uygun bir atmosfer, Venüs'ü zamanla daha hızlı döndürmüş olabilir.",
+        "Daha hızlı dönüş, gezegeni serin tutan bulutları dağıtmış olabilir. Bulutlar azalınca okyanuslar ısınıp buharlaşır. Bugün Venüs'te bir gün yaklaşık 117 Dünya günü sürüyor."
+      ],
+      "questions": [
+        {
+          "q": "Çalışmaya göre Venüs'te yaşama uygun dönem en fazla ne kadar sürdü?",
+          "options": [
+            "Yaklaşık 300 milyon yıl",
+            "Yaklaşık 3 milyar yıl",
+            "Yaklaşık 10 bin yıl"
+          ]
+        },
+        {
+          "q": "Yeni çalışma, önceki hesaplardan farklı olarak neyi hesaba kattı?",
+          "options": [
+            "Dönüş hızının zamanla değişmesini",
+            "Göktaşı çarpmalarını",
+            "Ay'ın çekim etkisini"
+          ]
+        },
+        {
+          "q": "Bugün Venüs'te bir gün yaklaşık ne kadar sürüyor?",
+          "options": [
+            "117 Dünya günü",
+            "24 saat",
+            "3 Dünya günü"
+          ]
+        }
+      ],
+      "expires": "2027-01-08"
+    },
+    {
+      "id": "g-2026-12-09-guvercin-bakis-takibi",
+      "cat": "gundem",
+      "title": "Güvercinler tehlikeyi birbirinin bakışından anlıyor",
+      "date": "2026-12-09",
+      "source": "PLOS Biology, EurekAlert!, Nautilus",
+      "tags": [
+        "bilim",
+        "doğa"
+      ],
+      "paragraphs": [
+        "Bir güvercin sürüsünde herkes aynı anda gökyüzünü izleyemez. Yeni bir araştırma, güvercinlerin bu sorunu basit bir yolla çözdüğünü gösteriyor: Birbirlerinin nereye baktığını takip ediyorlar. Çalışma 8 Aralık'ta PLOS Biology dergisinde yayımlandı.",
+        "Araştırmayı Almanya, İsviçre ve Japonya'dan bilim insanları yaptı. Ekip, 20 evcil güvercinin başına küçük hareket izleme işaretleri taktı. Güvercinler bir ahırda yem ararken kameralar her baş hareketini kaydetti.",
+        "Deneylerde önce bir ekranda büyüyen bir yırtıcı kuş gölgesi gösterildi. Ardından plastik bir yırtıcı kuş, makara düzeneğiyle odanın içinden geçirildi. Araştırmacılar, güvercinlerin tehlikeyi nasıl fark ettiğine baktı.",
+        "Tehlikeyi gören bir güvercin başka bir güvercinin görüş alanındaysa, o güvercin yırtıcıyı beş kata kadar daha hızlı buldu. Tespitlerin yaklaşık yüzde 28'i bu bakış takibiyle gerçekleşti.",
+        "Güvercinler bunu göz ucuyla, yani çevresel görüşle yapıyor. Arkadaşlarına dönüp bakmaları gerekmiyor, yem aramaya devam edebiliyorlar. Araştırmacılar, bu davranışın grup halinde yaşayan başka hayvanlarda da yaygın olabileceğini düşünüyor."
+      ],
+      "questions": [
+        {
+          "q": "Araştırmada kaç güvercin incelendi?",
+          "options": [
+            "20",
+            "200",
+            "5"
+          ]
+        },
+        {
+          "q": "Bakışı takip eden güvercin yırtıcıyı ne kadar hızlı buldu?",
+          "options": [
+            "Beş kata kadar daha hızlı",
+            "İki kat daha yavaş",
+            "Aynı hızda"
+          ]
+        },
+        {
+          "q": "Güvercinler arkadaşlarının bakışını nasıl fark ediyor?",
+          "options": [
+            "Göz ucuyla, çevresel görüşle",
+            "Seslerini dinleyerek",
+            "Kanat çırpışlarından"
+          ]
+        }
+      ],
+      "expires": "2027-01-08"
+    },
+    {
+      "id": "g-2026-12-09-ipek-oz-quito-sampiyon",
+      "cat": "gundem",
+      "title": "İpek Öz, Ekvador'da ilk WTA 125 tekler kupasını aldı",
+      "date": "2026-12-09",
+      "source": "Habertürk, Ajansspor, Türk Spor Ajansı",
+      "tags": [
+        "spor",
+        "tenis"
+      ],
+      "paragraphs": [
+        "Milli tenisçi İpek Öz, Ekvador'un başkenti Quito'daki WTA 125 turnuvasında tekler şampiyonu oldu. Turnuva 30 Kasım ile 6 Aralık arasında toprak kortta oynandı. Bu, 27 yaşındaki sporcunun kariyerindeki ilk WTA 125 tekler şampiyonluğu.",
+        "Finalde karşısında Letonyalı Darja Semenistaja vardı. Semenistaja turnuvanın 4 numaralı seri başıydı. İpek Öz maçı 6-1, 6-0 kazandı. Final yalnızca 49 dakika sürdü.",
+        "Turnuvanın en zorlu maçı ikinci turdaydı. Öz, geçen yılın şampiyonu Slovenyalı Polona Hercog'u üç sette yendi. Beş maçta yalnızca bir set kaybetti ve üç seri başını eledi.",
+        "WTA 125, kadın tenisinde ana WTA turnuvalarının bir alt basamağı. Öz bu kupayla 125 sıralama puanı kazandı. Turnuvaya dünya 259 numarası olarak başlamıştı ve ilk 200'e dönmesi bekleniyordu.",
+        "Öz, bir hafta önce Arjantin'deki bir WTA 125 turnuvasında çiftlerde de şampiyon olmuştu. Bu sezon WTA 125 tekler kupası kazanan üçüncü Türk tenisçi oldu. Ondan önce Berfu Cengiz Ankara'da, Ayla Aksu Kahraman Samsun'da kupa kaldırmıştı."
+      ],
+      "questions": [
+        {
+          "q": "İpek Öz finalde kimi yendi?",
+          "options": [
+            "Darja Semenistaja",
+            "Polona Hercog",
+            "Berfu Cengiz"
+          ]
+        },
+        {
+          "q": "Final maçı ne kadar sürdü?",
+          "options": [
+            "49 dakika",
+            "2 saat",
+            "13 dakika"
+          ]
+        },
+        {
+          "q": "Öz, bu sezon WTA 125 tekler kupası kazanan kaçıncı Türk tenisçi oldu?",
+          "options": [
+            "Üçüncü",
+            "İlk",
+            "Beşinci"
+          ]
+        }
+      ],
+      "expires": "2027-01-08"
+    },
+    {
       "id": "g-2026-12-07-gaia-dr4-yildiz-haritasi",
       "cat": "gundem",
       "title": "Gaia'nın yeni haritası: 2,8 milyar gök cismi",
